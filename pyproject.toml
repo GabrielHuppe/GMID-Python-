@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gmid-python"
+version = "0.1.0"
+description = "Python tools for Sky130 gm/Id LUT generation and transistor design"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+]
+
+[tool.setuptools.packages.find]
+include = ["gmid_python*"]
