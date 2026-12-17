@@ -2,9 +2,9 @@
 import os
 
 if __package__:
-    from . import gmid_engine as eng
+    from .. import gmid_engine as eng
 else:
-    import gmid_engine as eng
+    import gmid_python.gmid_engine as eng
 
 
 DEFAULT_RESULTS_DIR = "~/sky130_work/gmid_lut"

@@ -10,9 +10,9 @@ import sys
 from typing import Callable, Optional, Sequence
 
 if __package__:
-    from . import gmid_engine as eng
+    from .. import gmid_engine as eng
 else:
-    import gmid_engine as eng
+    import gmid_python.gmid_engine as eng
 
 
 ProgressCallback = Callable[[int, int, str], None]
